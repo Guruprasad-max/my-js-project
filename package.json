@@ -1,0 +1,16 @@
+{
+  "name": "stdlib",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "lint:js":"eslint .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "eslint": "^9.39.1"
+  }
+}
